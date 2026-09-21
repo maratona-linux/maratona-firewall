@@ -1,8 +1,9 @@
 prefix := /usr
 
-ntp_st1_servers := a.st1.ntp.br b.st1.ntp.br c.st1.ntp.br d.st1.ntp.br
+ntp_st1_servers := a.st1.ntp.br c.st1.ntp.br d.st1.ntp.br e.st1.ntp.br
 ntp_common_servers := a.ntp.br b.ntp.br c.ntp.br
-ntp_servers := $(ntp_st1_servers) $(ntp_common_servers) gps.ntp.br
+ntp_gps_servers := gps.nu.ntp.br gps.jd.ntp.br gps.ce.ntp.br
+ntp_servers := $(ntp_st1_servers) $(ntp_common_servers) $(ntp_gps_servers)
 
 installed_hosts := $(DESTDIR)$(prefix)/share/maratona-firewall/hosts
 
@@ -19,7 +20,7 @@ install-ntp-servers: $(installed_ntp_servers)
 
 install: install-ntp-servers install-systemd-hook
 	# main maratona-linux server
-	install -m 644 -D hosts/nutellaboot.naquadah.com.br $(installed_hosts)/nutellaboot.naquadah.com.br
+	install -m 644 -D hosts/nutellaboot.mdp.naquadah.com.br $(installed_hosts)/nutellaboot.mdp.naquadah.com.br
 	# create empty directories
 	install -d $(DESTDIR)/etc/maratona-firewall/hosts
 	install -d $(DESTDIR)/etc/maratona-firewall/ufwrules
