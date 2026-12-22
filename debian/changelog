@@ -1,3 +1,19 @@
+maratona-firewall (20260921) noble; urgency=medium
+
+  * Add NutellaBoot MDP to hosts file
+  * Remove bombonera.org from hosts
+  * Remove global.bombonera.org from hosts
+  * Remove nutellaboot.naquadah.com.br from hosts
+  * Add NTP server 200.160.7.196 to hosts
+  * Update IP from NTP server c.st1.ntp.br
+  * Remove obsolete NTP server b.st1.ntp.br
+  * Update the GPS NTP servers
+  * Add Vim swap files to .gitignore
+  * Update Makefile with changes
+  * Update debian/copyright to current year
+
+ -- Davi Antônio da Silva Santos <antoniossdavi@gmail.com>  Mon, 21 Sep 2026 00:08:08 -0300
+
 maratona-firewall (20240530) noble; urgency=medium
 
   * Update copyright file
